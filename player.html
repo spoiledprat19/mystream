@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now Playing — MyStream</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="player-page">
+
+  <nav class="navbar">
+    <div class="logo"><a href="index.html">&#8592; MyStream</a></div>
+  </nav>
+
+  <div class="player-wrapper">
+    <div class="player-container">
+      <iframe
+        id="video-frame"
+        src=""
+        allow="autoplay"
+        allowfullscreen
+        frameborder="0"
+      ></iframe>
+    </div>
+    <div class="player-info">
+      <h1 id="player-title">Loading...</h1>
+      <p id="player-desc"></p>
+      <div class="meta">
+        <span id="player-year"></span>
+        <span id="player-genre"></span>
+        <span id="player-duration"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="related-section">
+    <h2 class="row-title">More Movies</h2>
+    <div class="movie-grid" id="related-grid"></div>
+  </div>
+
+  <script src="js/movies.js"></script>
+  <script src="js/player.js"></script>
+</body>
+</html>
